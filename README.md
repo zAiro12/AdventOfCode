@@ -10,6 +10,25 @@ I make [**Advent of Code**](http://adventofcode.com/) in [Go](https://go.dev), [
 
 ## Risultati
 
+### [2026](https://github.com/zAiro12/AdventOfCode/tree/main/2026) (6⭐)
+
+|         | Parte 1 | Parte 2 |
+| :-----: | :-----: | :-----: |
+| [Giorno 1](https://adventofcode.com/2026/day/1)     | ⭐ | ⭐ |
+| [Giorno 2](https://adventofcode.com/2026/day/2)     | ⭐ | ⭐ |
+| [Giorno 3](https://adventofcode.com/2026/day/3)     | ⭐ | ⭐ |
+<!-- 
+| [Giorno 4](https://adventofcode.com/2026/day/4)     | ⭐ | ⭐ |
+| [Giorno 5](https://adventofcode.com/2026/day/5)     | ⭐ | ⭐ |
+| [Giorno 6](https://adventofcode.com/2026/day/6)     | ⭐ | ⭐ |
+| [Giorno 7](https://adventofcode.com/2026/day/7)     | ⭐ | ⭐ |
+| [Giorno 8](https://adventofcode.com/2026/day/8)     | ⭐ | ⭐ |
+| [Giorno 9](https://adventofcode.com/2026/day/9)     | ⭐ |  |
+| [Giorno 10](https://adventofcode.com/2026/day/10)   | ⭐ | ⭐ |
+| [Giorno 11](https://adventofcode.com/2026/day/11)   | ⭐ | ⭐ |
+| [Giorno 12](https://adventofcode.com/2026/day/12)   | ⭐ | ⭐ |
+-->
+
 ### [2025](https://github.com/zAiro12/AdventOfCode/tree/main/2025) (14⭐)
 
 |         | Parte 1 | Parte 2 |
