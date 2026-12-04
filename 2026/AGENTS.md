@@ -6,7 +6,7 @@ Progetto: soluzioni giornaliere in Go, una cartella per giorno (`1\`, `2\`, `3\`
 
 - Rispondi in italiano, in modo conciso.
 - Usa percorsi Windows e PowerShell.
-- Dopo ogni prompt completato, crea un commit e fai push su `main` (se la cartella non è un repository git, segnalalo e non inventare un remote).
+- Dopo ogni prompt completato, crea un commit e fai push sul branch di lavoro, mai direttamente su `main`. Prima di portare il lavoro su `main`, fai uno squash dei commit del branch in un unico commit.
 - Modifica solo ciò che serve: niente refactoring o file non richiesti.
 
 ## Struttura di ogni giorno
