@@ -6,7 +6,7 @@ Progetto: soluzioni giornaliere in Go, una cartella per giorno (`1\`, `2\`, `3\`
 
 - Rispondi in italiano, in modo conciso.
 - Usa percorsi Windows e PowerShell.
-- Dopo ogni prompt completato, crea un commit e fai push sul branch di lavoro, mai direttamente su `main`. Prima di portare il lavoro su `main`, fai uno squash dei commit del branch in un unico commit; dopo il push su `main`, elimina il branch di lavoro locale e remoto.
+- Dopo ogni prompt che modifica file, crea un commit e fai push sul branch di lavoro. Se non ci sono modifiche, non creare commit. Non committare né fare push direttamente su `main`. Porta il lavoro su `main` solo se l'utente lo richiede esplicitamente. In tal caso, fai lo squash dei commit del branch in un unico commit, esegui il push su `main`, poi elimina il branch di lavoro locale e remoto.
 - Modifica solo ciò che serve: niente refactoring o file non richiesti.
 
 ## Struttura di ogni giorno
@@ -22,7 +22,7 @@ N\
 
 - `template.go.txt` è il template (estensione `.txt` per evitare errori "main redeclared" nell'editor). Non rinominarlo in `.go`.
 - Il `main` ricava il file di input dal nome della cartella corrente (`N.txt`); con qualsiasi argomento (`go run . test`) legge `test.txt`.
-- Per creare un nuovo giorno esegui `.\new-day.ps1` (giorno corrente) o `.\new-day.ps1 N`, dalla cartella principale. Dettagli in [README.md](README.md).
+- Per creare un nuovo giorno esegui `.\new-day.ps1 N`, dalla cartella principale, usando il numero del giorno indicato dall'utente; se non è indicato, chiedi quale numero usare. Dettagli in [README.md](README.md).
 
 ## Test
 
@@ -32,6 +32,6 @@ N\
 
 ## Aggiornare questo file
 
-- Quando l'utente dà una nuova regola o preferenza duratura, aggiungila qui.
+- Quando l'utente dà una nuova regola o preferenza duratura, proponi qui la modifica e applicala solo se l'utente la approva esplicitamente.
 - Al termine del lavoro sul giorno corrente, aggiorna il `README.md` nella cartella principale: segna le stelle ottenute nella riga già predisposta per quel giorno nella sezione dell'anno corrente e aggiorna il totale annuale.
 - Alla fine del lavoro sul giorno corrente, verifica se questo file necessita aggiornamenti (es. sezioni obsolete o non più valide) e segnala le modifiche proposte all'utente; sarà l'utente a decidere se applicarle.
