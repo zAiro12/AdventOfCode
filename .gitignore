@@ -13,3 +13,5 @@ obj
 *.json
 *.mod
 *.txt
+!2026/template.go.txt
+!2026/*/go.mod
