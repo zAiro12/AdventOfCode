@@ -13,5 +13,8 @@ obj
 *.json
 *.mod
 *.txt
+!2020/1/test.txt
+!2016/1/test.txt
+!2018/1/test.txt
 !2026/template.go.txt
 !2026/*/go.mod
