@@ -167,11 +167,29 @@ I make [**Advent of Code**](http://adventofcode.com/) in [Go](https://go.dev), [
 <!-- | [Giorno 16](https://adventofcode.com/2021/day/16) |  |  |
 | [Giorno 17](https://adventofcode.com/2021/day/17) |  |  | -->
 
+### [2020](https://github.com/zAiro12/AdventOfCode/tree/main/2020)
+
+| | Parte 1 | Parte 2 |
+| :-----: | :-----: | :-----: |
+| [Giorno 1](https://adventofcode.com/2020/day/1) | | |
+
 ### [2019](https://github.com/zAiro12/AdventOfCode/tree/main/2019)
 
 | | Parte 1 | Parte 2 |
 | :-----: | :-----: | :-----: |
 | [Giorno 6](https://adventofcode.com/2019/day/6) | ⭐ | ⭐ |
+
+### [2018](https://github.com/zAiro12/AdventOfCode/tree/main/2018) (1⭐)
+
+| | Parte 1 | Parte 2 |
+| :-----: | :-----: | :-----: |
+| [Giorno 1](https://adventofcode.com/2018/day/1) | ⭐ | |
+
+### [2016](https://github.com/zAiro12/AdventOfCode/tree/main/2016) (2⭐)
+
+| | Parte 1 | Parte 2 |
+| :-----: | :-----: | :-----: |
+| [Giorno 1](https://adventofcode.com/2016/day/1) | ⭐ | ⭐ |
 
 ### [2015](https://github.com/zAiro12/AdventOfCode/tree/main/2015)
 
