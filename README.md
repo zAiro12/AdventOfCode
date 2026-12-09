@@ -10,7 +10,7 @@ I make [**Advent of Code**](http://adventofcode.com/) in [Go](https://go.dev), [
 
 ## Risultati
 
-### [2026](https://github.com/zAiro12/AdventOfCode/tree/main/2026) (12⭐)
+### [2026](https://github.com/zAiro12/AdventOfCode/tree/main/2026) (15⭐)
 
 | | Parte 1 | Parte 2 |
 | :-----: | :-----: | :-----: |
@@ -19,10 +19,13 @@ I make [**Advent of Code**](http://adventofcode.com/) in [Go](https://go.dev), [
 | [Giorno 3](https://adventofcode.com/2026/day/3) | ⭐ | ⭐ |
 | [Giorno 4](https://adventofcode.com/2026/day/4) | ⭐ | ⭐ |
 | [Giorno 5](https://adventofcode.com/2026/day/5) | ⭐ | ⭐ |
-| [Giorno 6](https://adventofcode.com/2026/day/6) | ⭐ | ⭐ |
+| [Giorno 6](https://adventofcode.com/2026/day/6) | ⭐ | ⭐🤖 |
+| [Giorno 7](https://adventofcode.com/2026/day/7) | ⭐ | ⭐ |
+| [Giorno 8](https://adventofcode.com/2026/day/8) | ⭐ | ❌ |
+
+Legenda: 🤖 = parte risolta con l'aiuto dell'AI; ❌ = soluzione generata dall'AI e non compresa.
+
 <!--
-| [Giorno 7](https://adventofcode.com/2026/day/7)     | ⭐ | ⭐ |
-| [Giorno 8](https://adventofcode.com/2026/day/8)     | ⭐ | ⭐ |
 | [Giorno 9](https://adventofcode.com/2026/day/9)     | ⭐ |  |
 | [Giorno 10](https://adventofcode.com/2026/day/10)   | ⭐ | ⭐ |
 | [Giorno 11](https://adventofcode.com/2026/day/11)   | ⭐ | ⭐ |

@@ -51,36 +51,6 @@ func sommaDistanze(start int, mappa map[int][]int) int {
 	return tot
 }
 
-func abs(n int) int {
-	if n < 0 {
-		return -n
-	}
-	return n
-}
-
-func manhattan(a, b coordinates) int {
-	return abs(a.x-b.x) + abs(a.y-b.y)
-}
-
-func bfsDistanze(start int, grafo map[int][]int) map[int]int {
-	dist := map[int]int{start: 0}
-	queue := []int{start}
-
-	for len(queue) > 0 {
-		curr := queue[0]
-		queue = queue[1:]
-		d := dist[curr]
-
-		for _, next := range grafo[curr] {
-			if _, seen := dist[next]; !seen {
-				dist[next] = d + 1
-				queue = append(queue, next)
-			}
-		}
-	}
-	return dist
-}
-
 func buildGraph(input string) map[int][]int {
 	grafo := map[int][]int{}
 	scanner := bufio.NewScanner(strings.NewReader(input))
