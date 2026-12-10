@@ -51,5 +51,23 @@ func TestSolveA(t *testing.T) {
 }
 
 func TestSolveB(t *testing.T) {
-	t.Skip("aggiungere input e risultato atteso della parte B")
+	tests := []struct {
+		name     string
+		input    string
+		expected int
+	}{
+		{"prima regione", regione1, 21},
+		{"seconda regione", regione2, 16},
+		{"terza regione", regione3, 34},
+		{"tutte le regioni", regione1 + "\n\n" + regione2 + "\n\n" + regione3, 11424},
+	}
+
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			result := SolveB(tt.input)
+			if result != tt.expected {
+				t.Errorf("SolveB(%q) = %d, want %d", tt.input, result, tt.expected)
+			}
+		})
+	}
 }
