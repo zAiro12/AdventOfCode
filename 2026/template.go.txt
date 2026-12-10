@@ -1,17 +1,29 @@
 package main
 
 import (
+	"bufio"
 	"fmt"
 	"os"
 	"path/filepath"
+	"strings"
 )
 
+func leggiInput(input string) {
+	scanner := bufio.NewScanner(strings.NewReader(input))
+	for scanner.Scan() {
+		line := scanner.Text()
+		_ = line
+	}
+}
+
 func SolveA(input string) int {
-	panic("SolveA non implementata")
+	leggiInput(input)
+	return 0
 }
 
 func SolveB(input string) int {
-	panic("SolveB non implementata")
+	leggiInput(input)
+	return 0
 }
 
 func main() {
