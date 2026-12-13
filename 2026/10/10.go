@@ -101,6 +101,33 @@ func calcolaPercorso(board Board) int{
 	return sumDistanze
 }
 
+func calcolaPercorsiSimultanei(board Board) int{
+	visited := make(map[Point]bool)
+	distanze := make(map[Point]int)
+	var sumDistanze int
+	start := board.start
+	coda := make([][]Point, len(start))
+	for i, s := range start {
+		coda[i] = []Point{s}
+		distanze[s] = 0
+		visited[s] = true
+	}
+
+	for {
+		for i := range start {
+			toCheck := checkPossibilita(board, curr)
+			// fmt.Println(i, coda[i])
+			fmt.Println(i, len(coda))
+		}
+
+		if true{
+			break
+		}
+	}
+	fmt.Println(coda)
+	return sumDistanze
+}
+
 func SolveA(input string) int {
 	boards := leggiInput(input)
 	result := 1
@@ -111,8 +138,12 @@ func SolveA(input string) int {
 }
 
 func SolveB(input string) int {
-	leggiInput(input)
-	return 0
+	boards := leggiInput(input)
+	result := 1
+	for _, board := range boards {
+		result *= calcolaPercorsiSimultanei(board)
+	}
+	return result
 }
 
 func main() {
